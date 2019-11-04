@@ -23,11 +23,11 @@
 - same repo ( / repo group )
 
 ## Back End Builds:
-Workers
-Possibly github and facade workers for issue 386
-API endpoints ???
-Issue 387
-Dumping csv or json to check if metrics exist
+- Workers
+- Possibly github and facade workers for issue 386
+- API endpoints ???
+- Issue 387
+- Dumping csv or json to check if metrics exist
 
 # Deliverables
 - Refined responsive UI
